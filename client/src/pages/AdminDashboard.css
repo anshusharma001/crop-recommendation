@@ -1,0 +1,245 @@
+.admin-wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 20px 48px;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #163024;
+}
+
+.admin-btn {
+  background: #1e4d38;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.admin-btn:hover {
+  background: #153828;
+}
+
+.admin-btn-danger {
+  background: #b91c1c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.admin-btn-danger:hover {
+  background: #991b1b;
+}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #dcd7c9;
+  padding-bottom: 12px;
+}
+
+.admin-tab {
+  background: #ece8dc;
+  color: #1f2937;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.admin-tab.active {
+  background: #1e4d38;
+  color: #ffffff;
+}
+
+.admin-profile-card {
+  background: #ffffff;
+  border: 1px solid #e2ddd0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.admin-profile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #f0ece1;
+}
+
+.admin-profile-title {
+  margin: 0;
+  font-size: 20px;
+  color: #163024;
+}
+
+.admin-profile-sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #5a655e;
+}
+
+.admin-role-badge {
+  background: #1e4d38;
+  color: #ffffff;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.admin-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.admin-profile-field {
+  background: #faf8f2;
+  border: 1px solid #ece8dc;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.admin-profile-field span {
+  display: block;
+  font-size: 11px;
+  color: #5a655e;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.admin-profile-field strong {
+  font-size: 13px;
+  color: #163024;
+  word-break: break-all;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.admin-card {
+  background: #ffffff;
+  border: 1px solid #e2ddd0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.admin-card-label {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #5a655e;
+}
+
+.admin-card-value {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: #163024;
+}
+
+.admin-card h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  color: #163024;
+}
+
+.admin-crop-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.admin-crop-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0ece1;
+  font-size: 14px;
+}
+
+.admin-crop-item:last-child {
+  border-bottom: none;
+}
+
+.admin-search {
+  width: 100%;
+  max-width: 340px;
+  padding: 9px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #cbd5c0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.admin-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e2ddd0;
+  border-radius: 12px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #ece8dc;
+}
+
+.admin-table th {
+  background: #f3f0e6;
+  color: #163024;
+  font-weight: 600;
+}
+
+.admin-select {
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5c0;
+  background: #ffffff;
+}
+
+.admin-error {
+  color: #b91c1c;
+  padding: 20px;
+}

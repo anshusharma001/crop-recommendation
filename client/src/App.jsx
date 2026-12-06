@@ -14,23 +14,43 @@ import AdminDashboard from "./pages/AdminDashboard";
 import "./App.css";
 
 function AppRoutes() {
-  const { user } = useAuth();
-  const guard = (el) => <ProtectedRoute role="user">{el}</ProtectedRoute>;
+  const { user, loading } = useAuth();
+
+  if (loading) {
+    return <div className="p-6">Loading...</div>;
+  }
+
+  const guardBoth = (el) => (
+    <ProtectedRoute role={["user", "admin"]}>{el}</ProtectedRoute>
+  );
 
   return (
     <div className="app-shell">
       <Navbar />
       <main className="app-main">
         <Routes>
-          <Route path="/login" element={user ? <Navigate to={user.role === "admin" ? "/admin" : "/"} /> : <Login />} />
-          <Route path="/register" element={user ? <Navigate to="/" /> : <Register />} />
-          <Route path="/" element={user?.role === "admin" ? <Navigate to="/admin" /> : guard(<Home />)} />
-          <Route path="/about" element={guard(<About />)} />
-          <Route path="/contact" element={guard(<Contact />)} />
-          <Route path="/recommend" element={guard(<Recommend />)} />
-          <Route path="/profile" element={guard(<Profile />)} />
-          <Route path="/admin" element={<ProtectedRoute role="admin"><AdminDashboard /></ProtectedRoute>} />
-          <Route path="*" element={<Navigate to="/" />} />
+          <Route
+            path="/login"
+            element={user ? <Navigate to="/" replace /> : <Login />}
+          />
+          <Route
+            path="/register"
+            element={user ? <Navigate to="/" replace /> : <Register />}
+          />
+          <Route path="/" element={guardBoth(<Home />)} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/recommend" element={guardBoth(<Recommend />)} />
+          <Route path="/profile" element={guardBoth(<Profile />)} />
+          <Route
+            path="/admin"
+            element={
+              <ProtectedRoute role="admin">
+                <AdminDashboard />
+              </ProtectedRoute>
+            }
+          />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
       <Footer />

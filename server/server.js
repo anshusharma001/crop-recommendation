@@ -4,6 +4,7 @@ const cors = require("cors");
 const mongoose = require("mongoose");
 const predictRoutes = require("./routes/predict");
 const authRoutes = require("./routes/auth");
+const adminRoutes = require("./routes/admin");
 
 const app = express();
 app.use(cors());
@@ -12,6 +13,7 @@ app.use(express.json());
 app.get("/", (req, res) => res.json({ status: "server ok" }));
 app.use("/api", predictRoutes);
 app.use("/api/auth", authRoutes);
+app.use("/api/admin", adminRoutes);
 
 mongoose
   .connect(process.env.MONGO_URI, { serverSelectionTimeoutMS: 5000 })
